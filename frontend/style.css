@@ -878,3 +878,123 @@ td:first-child {
         bottom: 12px;
     }
 }
+
+/* =====================================================
+   SMARTLOG GROUPED EVENT DISPLAY
+===================================================== */
+
+.event-group-row {
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.event-group-row:hover {
+    background: rgba(34, 211, 238, 0.10);
+}
+
+.group-arrow {
+    display: inline-block;
+    color: var(--cyan);
+    font-size: 10px;
+    margin-right: 8px;
+}
+
+.event-code {
+    display: block;
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.occurrence-count {
+    display: inline-block;
+    padding: 6px 10px;
+    color: var(--cyan);
+    background: rgba(34, 211, 238, 0.10);
+    border: 1px solid rgba(34, 211, 238, 0.18);
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.expanded-event-row > td {
+    padding: 0;
+    background: #0b1727;
+}
+
+.expanded-event-content {
+    padding: 18px;
+    border-left: 3px solid var(--cyan);
+}
+
+.expanded-event-heading {
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 13px;
+}
+
+.individual-event-table {
+    min-width: 650px;
+}
+
+.individual-event-table th {
+    background: #17263a;
+}
+
+.individual-event-table td {
+    font-size: 10px;
+}
+
+/* =====================================================
+   COMPACT SECURITY ALERT
+===================================================== */
+
+#criticalAlertPopup {
+    width: min(390px, calc(100vw - 30px));
+    max-height: 75vh;
+    overflow-y: auto;
+}
+
+.critical-alert-box {
+    padding: 17px;
+}
+
+.critical-alert-title {
+    margin-bottom: 8px;
+}
+
+.critical-alert-event {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.critical-alert-details {
+    font-size: 11px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.critical-alert-details p {
+    margin-bottom: 5px;
+}
+
+.alert-short-message {
+    margin-top: 12px;
+    padding: 10px;
+    color: #e2e8f0;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 7px;
+    line-height: 1.5;
+}
+
+.critical-alert-actions {
+    gap: 6px;
+}
+
+.critical-alert-actions button {
+    padding: 8px 10px;
+    font-size: 9px;
+}
+

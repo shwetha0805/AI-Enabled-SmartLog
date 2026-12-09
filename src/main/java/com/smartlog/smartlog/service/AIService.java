@@ -39,11 +39,10 @@ public class AIService {
             payload.put("eventCode", valueOrDefault(log.getEventCode(), "UNKNOWN"));
             payload.put("message", valueOrDefault(log.getMessage(), ""));
 
-            // These fields are not stored in the current Log entity.
-            // Python will use its documented defaults for now.
-            payload.put("outcome", "UNKNOWN");
-            payload.put("channel", "Security");
-            payload.put("logonType", "UNKNOWN");
+            // Send actual Windows event details to the AI service.
+            payload.put("outcome", valueOrDefault(log.getOutcome(), "UNKNOWN"));
+            payload.put("channel", valueOrDefault(log.getChannel(), "UNKNOWN"));
+            payload.put("logonType", valueOrDefault(log.getLogonType(), "UNKNOWN"));
 
             HttpEntity<Map<String, Object>> request =
                     new HttpEntity<>(payload, headers);
