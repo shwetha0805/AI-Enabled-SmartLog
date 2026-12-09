@@ -1,4 +1,4 @@
-# AI enabled SmartLog
+# AI Enabled SmartLog
 
 AI enabled SmartLog is a software-based security log monitoring and analysis system designed to collect, process, analyze, and visualize Windows security events.
 
